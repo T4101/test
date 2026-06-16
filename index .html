@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>M&amp;N Forensics &amp; Death Investigations Consultants | Maseru, Lesotho</title>
+<meta name="description" content="Independent forensic, medico-legal and investigative services for legal practitioners, insurers, government agencies and private clients across Lesotho and Southern Africa.">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+
+<style>
+/* --- Service card watermark logo --- */
+.service-card {
+  overflow: hidden;
+}
+.service-card .card-watermark {
+  position: absolute;
+  bottom: -10px;
+  right: -10px;
+  width: 90px;
+  height: 90px;
+  object-fit: contain;
+  opacity: 0.07;
+  pointer-events: none;
+  border-radius: 50%;
+  transition: opacity 0.3s ease;
+  z-index: 0;
+}
+.service-card:hover .card-watermark {
+  opacity: 0.13;
+}
+.service-card > *:not(.card-watermark) {
+  position: relative;
+  z-index: 1;
+}
+/* 5-card grid on home page: 3 top + 2 bottom centred */
+.services-grid-five {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+.services-grid-five .service-card:nth-child(4),
+.services-grid-five .service-card:nth-child(5) {
+  grid-column: span 1;
+}
+.services-grid-five-bottom {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+  margin-top: 22px;
+  max-width: calc(66.666% + 7.33px);
+  /* centre the two bottom cards under the middle columns */
+  margin-left: auto;
+  margin-right: auto;
+}
+@media(max-width:1024px){
+  .services-grid-five { grid-template-columns: repeat(2,1fr); }
+  .services-grid-five-bottom { max-width:100%; grid-template-columns:repeat(2,1fr); }
+}
+@media(max-width:600px){
+  .services-grid-five { grid-template-columns: 1fr; }
+  .services-grid-five-bottom { grid-template-columns: 1fr; max-width:100%; }
+}
+</style>
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+  <div class="container">
+    <div class="topbar-left">
+      <a href="tel:+26663885988"><i class="fa-solid fa-phone"></i>+266 6388 5988</a>
+      <a href="mailto:info@mnforensics.com"><i class="fa-solid fa-envelope"></i>info@mnforensics.com</a>
+      <span><i class="fa-solid fa-location-dot"></i>Maseru, Lesotho</span>
+    </div>
+    <div class="topbar-case">EST. CASE FILE — TRUTH THROUGH SCIENCE</div>
+  </div>
+</div>
+
+<!-- HEADER -->
+<header>
+  <div class="nav-wrap">
+    <a href="index.html" class="logo">
+      <img src="logo1.jpeg" alt="M&amp;N Forensics Logo">
+      <div class="logo-text">
+        <h1>M&amp;N Forensics</h1>
+        <p><b>Death Investigations Consultants (Pty) Ltd</b></p>
+      </div>
+    </a>
+
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="industries.html">Industries</a></li>
+        <li><a href="why-us.html">Why Choose Us</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+    </nav>
+
+    <button class="nav-toggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="nav-overlay"></div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container">
+    <div class="hero-content">
+      <h2>Scientific Truth.<br><span class="accent">Professional Integrity.</span></h2>
+      <h3>Expert forensic solutions for the cases that matter most.</h3>
+      <p>
+        We provide independent forensic, medico-legal and investigative services to
+        insurance companies, legal practitioners, government agencies, law enforcement,
+        laboratories, corporations and private clients throughout Lesotho and Southern Africa.
+      </p>
+      <div class="hero-actions">
+        <a href="contact.html" class="btn btn-primary">Request Consultation</a>
+        <a href="services.html" class="btn btn-outline">Our Services</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ICON STRIP -->
+<section class="icon-strip">
+  <div class="icon-strip-inner">
+    <div class="icon-box"><i class="fa-solid fa-dna"></i><p>Death Investigations</p></div>
+    <div class="icon-box"><i class="fa-solid fa-fingerprint"></i><p>Human Identification</p></div>
+    <div class="icon-box"><i class="fa-solid fa-microscope"></i><p>Forensic Pathology</p></div>
+    <div class="icon-box"><i class="fa-solid fa-dna"></i><p>DNA &amp; Genetics</p></div>
+    <div class="icon-box"><i class="fa-solid fa-flask"></i><p>Toxicology</p></div>
+    <div class="icon-box"><i class="fa-solid fa-magnifying-glass"></i><p>Crime Scene</p></div>
+    <div class="icon-box"><i class="fa-solid fa-clipboard-check"></i><p>Laboratory QA</p></div>
+    <div class="icon-box"><i class="fa-solid fa-scale-balanced"></i><p>Expert Witness</p></div>
+  </div>
+</section>
+
+<!-- ABOUT / WHO WE ARE -->
+<section class="section">
+  <div class="container about reveal">
+
+    <div class="about-media">
+      <img src="scene.jfif" alt="Forensic scene investigation" style="width:100%;height:460px;object-fit:cover;border-radius:var(--radius);box-shadow:var(--shadow);">
+      <div class="about-media-tag">
+        <div class="lbl">"Death investigation consultants"</div>
+      </div>
+    </div>
+
+    <div class="who-we-are">
+      <div class="eyebrow">Who We Are</div>
+      <h2 class="section-title">Independent forensic expertise you can rely on</h2>
+      <p>
+        M&amp;N Forensics and Death Investigations Consultants (Pty) Ltd is an independent
+        forensic consultancy delivering scientifically sound, objective and defensible
+        forensic services. Our multidisciplinary expertise and advanced investigative
+        approach ensure reliable solutions in complex medico-legal matters.
+      </p>
+      <p>
+        Every engagement is treated as its own case file — documented, reviewed and
+        reported with the rigour required to stand up to scrutiny in court, in the
+        boardroom, or in the field.
+      </p>
+
+      <div class="pillars">
+        <div class="pillar"><i class="fa-solid fa-circle-check"></i> Evidence-based findings</div>
+        <div class="pillar"><i class="fa-solid fa-circle-check"></i> Strict confidentiality</div>
+        <div class="pillar"><i class="fa-solid fa-circle-check"></i> Court-ready reporting</div>
+        <div class="pillar"><i class="fa-solid fa-circle-check"></i> Regional &amp; international reach</div>
+      </div>
+
+      <a href="about.html" class="btn btn-outline-dark">Learn More About Us</a>
+    </div>
+
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="section services">
+  <div class="container">
+
+    <div class="services-head reveal">
+      <div>
+        <div class="eyebrow">Our Services</div>
+        <h2 class="section-title">Specialist forensic disciplines, one consultancy</h2>
+        <p class="section-lede">Select any service below to open its case file and view the full scope of work, who it's for, and how we approach it.</p>
+      </div>
+      <a href="services.html" class="btn btn-outline-dark">View All Services</a>
+    </div>
+
+    <!-- TOP ROW: 3 cards -->
+    <div class="services-grid-five reveal-stagger">
+
+      <div class="service-card" data-service="crime-scene">
+        <img src="logo1.jpeg" alt="" class="card-watermark" aria-hidden="true">
+        <div class="case-no">File No. 01</div>
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <h3>Crime Scene Investigation</h3>
+        <p>Professional medico-legal and forensic crime scene services — from evidence recovery to full scene reconstruction.</p>
+        <div class="open-tag">Open case file <i class="fa-solid fa-arrow-right"></i></div>
+      </div>
+
+      <div class="service-card" data-service="dna-forensics">
+        <img src="logo1.jpeg" alt="" class="card-watermark" aria-hidden="true">
+        <div class="case-no">File No. 02</div>
+        <i class="fa-solid fa-dna"></i>
+        <h3>DNA Forensics &amp; Forensic Genetics</h3>
+        <p>Advanced forensic genetic consultation for identification, kinship, missing persons and biological evidence interpretation.</p>
+        <div class="open-tag">Open case file <i class="fa-solid fa-arrow-right"></i></div>
+      </div>
+
+      <div class="service-card" data-service="forensic-toxicology">
+        <img src="logo1.jpeg" alt="" class="card-watermark" aria-hidden="true">
+        <div class="case-no">File No. 03</div>
+        <i class="fa-solid fa-flask"></i>
+        <h3>Forensic Toxicology</h3>
+        <p>Detection, interpretation and evaluation of drugs, alcohol, poisons, toxins and environmental contaminants in forensic contexts.</p>
+        <div class="open-tag">Open case file <i class="fa-solid fa-arrow-right"></i></div>
+      </div>
+
+    </div>
+
+    <!-- BOTTOM ROW: 2 cards centred -->
+    <div class="services-grid-five-bottom reveal-stagger">
+
+      <div class="service-card" data-service="corporate-fraud">
+        <img src="logo1.jpeg" alt="" class="card-watermark" aria-hidden="true">
+        <div class="case-no">File No. 04</div>
+        <i class="fa-solid fa-shield-halved"></i>
+        <h3>Corporate &amp; Insurance Fraud Investigations</h3>
+        <p>Independent forensic review of suspected fraudulent pathological, toxicological and human identification-related matters.</p>
+        <div class="open-tag">Open case file <i class="fa-solid fa-arrow-right"></i></div>
+      </div>
+
+      <div class="service-card" data-service="quality-assurance">
+        <img src="logo1.jpeg" alt="" class="card-watermark" aria-hidden="true">
+        <div class="case-no">File No. 05</div>
+        <i class="fa-solid fa-microscope"></i>
+        <h3>Quality Assurance &amp; Laboratory Auditing</h3>
+        <p>Scientific quality management, laboratory auditing and ISO compliance consultation for forensic and analytical laboratories.</p>
+        <div class="open-tag">Open case file <i class="fa-solid fa-arrow-right"></i></div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- INDUSTRIES -->
+<section class="section--tight section--dark">
+  <div class="container reveal">
+    <div class="eyebrow">Industries We Serve</div>
+    <h2 class="section-title">Trusted across sectors that depend on certainty</h2>
+
+    <div class="industry-grid reveal-stagger">
+      <div class="industry"><i class="fa-solid fa-shield"></i> Insurance Companies</div>
+      <div class="industry"><i class="fa-solid fa-scale-balanced"></i> Legal Firms</div>
+      <div class="industry"><i class="fa-solid fa-building-columns"></i> Government Agencies</div>
+      <div class="industry"><i class="fa-solid fa-badge-sheriff"></i> Law Enforcement</div>
+      <div class="industry"><i class="fa-solid fa-flask"></i> Laboratories</div>
+      <div class="industry"><i class="fa-solid fa-industry"></i> Mining Companies</div>
+      <div class="industry"><i class="fa-solid fa-heart"></i> NGOs</div>
+      <div class="industry"><i class="fa-solid fa-user"></i> Private Clients</div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section class="section section--paper2">
+  <div class="container why-wrap">
+
+    <div class="reveal">
+      <div class="eyebrow">Why Choose Us</div>
+      <h2 class="section-title">Findings that hold up — wherever they're tested</h2>
+      <p class="section-lede" style="margin-bottom:30px;">
+        Our reputation is built on objectivity. Every report we issue is constructed to
+        withstand cross-examination, peer review, and the scrutiny of all parties involved.
+      </p>
+
+      <div class="stat-list">
+        <div class="stat-row">
+          <span class="stat-label">Forensic disciplines covered</span>
+          <span class="stat-value"><span class="gold">10</span>+</span>
+        </div>
+        <div class="stat-row">
+          <span class="stat-label">Confidentiality on every file</span>
+          <span class="stat-value">100<span class="gold">%</span></span>
+        </div>
+        <div class="stat-row">
+          <span class="stat-label">Regional &amp; cross-border coverage</span>
+          <span class="stat-value">SADC<span class="gold">+</span></span>
+        </div>
+      </div>
+
+      <a href="why-us.html" class="btn btn-outline-dark" style="margin-top:30px;">More Reasons to Choose Us</a>
+    </div>
+
+    <div class="why-grid reveal-stagger">
+      <div class="why-card">
+        <i class="fa-solid fa-magnifying-glass-chart"></i>
+        <h4>Independent &amp; Objective</h4>
+        <p>No conflicts of interest — findings follow the evidence, not the brief.</p>
+      </div>
+      <div class="why-card">
+        <i class="fa-solid fa-file-shield"></i>
+        <h4>Court-Ready Reporting</h4>
+        <p>Reports structured for legal proceedings, inquests and tribunals.</p>
+      </div>
+      <div class="why-card">
+        <i class="fa-solid fa-people-group"></i>
+        <h4>Multidisciplinary Team</h4>
+        <p>Pathology, anthropology, toxicology and DNA expertise under one roof.</p>
+      </div>
+      <div class="why-card">
+        <i class="fa-solid fa-lock"></i>
+        <h4>Strict Confidentiality</h4>
+        <p>Every case file is handled under formal chain-of-custody protocols.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- CTA BAND -->
+<section class="cta-band">
+  <div class="container cta-band-inner reveal">
+    <h2>Have a case that needs an independent expert opinion?</h2>
+    <p>Our team is available to discuss your matter in confidence and advise on the appropriate forensic discipline.</p>
+    <div class="cta-actions">
+      <a href="contact.html" class="btn btn-primary">Request Consultation</a>
+      <a href="tel:+26663885988" class="btn btn-outline"><i class="fa-solid fa-phone"></i> +266 6388 5988</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+
+      <div>
+        <div class="footer-brand">
+          <img src="logo1.jpeg" alt="M&amp;N Forensics Logo">
+          <div>
+            <h3>M&amp;N Forensics</h3>
+            <p>DEATH INVESTIGATIONS CONSULTANTS (PTY) LTD</p>
+          </div>
+        </div>
+        <p style="max-width:280px;color:#7c8aab;">
+          Independent forensic, medico-legal and investigative services across Lesotho and Southern Africa.
+        </p>
+        <div class="footer-social">
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="#" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Navigate</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="industries.html">Industries</a></li>
+          <li><a href="why-us.html">Why Choose Us</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="services.html">Death Investigations</a></li>
+          <li><a href="services.html">Human Identification</a></li>
+          <li><a href="services.html">Crime Scene Investigation</a></li>
+          <li><a href="services.html">DNA Forensics</a></li>
+          <li><a href="services.html">Expert Witness</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><i class="fa-solid fa-location-dot" style="color:var(--gold);margin-right:8px;"></i>Maseru, Lesotho</li>
+          <li><a href="tel:+26663885988">+266 6388 5988</a></li>
+          <li><a href="tel:+26656277108">+266 5627 7108</a></li>
+          <li><a href="mailto:info@mnforensics.com">info@mnforensics.com</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <div>&copy; 2026 M&amp;N Forensics and Death Investigations Consultants (Pty) Ltd. All rights reserved.</div>
+      <div>
+        <a href="contact.html">Privacy</a>
+        <a href="contact.html">Terms</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
